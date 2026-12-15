@@ -210,7 +210,7 @@ wheels = [
 
 [[package]]
 name = "keycard"
-version = "0.4.0"
+version = "0.8.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ber-tlv" },
@@ -218,9 +218,9 @@ dependencies = [
     { name = "ecdsa" },
     { name = "pyscard" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fe/e4/f47b9d8fc3a20a8bdf149d56e1341e68c0cd9057d3b58c5c3967b5ca5611/keycard-0.4.0.tar.gz", hash = "sha256:d38c935cd86cdf6c697480a69b1eed5295bad18f54e67621ad642cf1bd7ed2e2", size = 38362, upload-time = "2026-10-11T12:33:26.663Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ac/6c/ab1bd2f6f129915883aed17b46aea62d3466bf0e3ee220b3cfa3bba06e87/keycard-0.8.0.tar.gz", hash = "sha256:45b0bcb2b9c674ab7b8a729adbe0ed2169299e76c72342c7fa43af707d414095", size = 52089, upload-time = "2026-12-15T14:19:10.153Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e4/7f/02a2348126a2c6e8721c566beffb0bf4e21b29c2cb3442a887124ea65104/keycard-0.4.0-py3-none-any.whl", hash = "sha256:92a9aea6b0645fd4d62be2e4241dede3e07bb47f506633788667b4c181ae7fbb", size = 54985, upload-time = "2026-10-11T12:33:24.949Z" },
+    { url = "https://files.pythonhosted.org/packages/82/5d/719a70d4398627e40381958be21d46beacfc7685ca9c95bae732a0697e9e/keycard-0.8.0-py3-none-any.whl", hash = "sha256:f1bef833666db6089bc833d5425fe5b7c1dda51a5369ecb903b85c5bdf17bde4", size = 61130, upload-time = "2026-12-15T14:19:08.729Z" },
 ]
 
 [[package]]
@@ -290,7 +290,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "cryptography", specifier = ">=42.0.0" },
-    { name = "keycard", specifier = ">=0.4.0" },
+    { name = "keycard", specifier = ">=0.8.0" },
 ]
 
 [[package]]
